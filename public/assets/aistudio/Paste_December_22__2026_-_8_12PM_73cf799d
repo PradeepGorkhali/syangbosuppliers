@@ -1,0 +1,1158 @@
+# PROJECT: SYANGBO SUPPLIERS – COMPLETE BUSINESS E-COMMERCE & SERVICE MANAGEMENT WEB APPLICATION
+
+Act as a senior full-stack MERN developer, UI/UX designer, database architect, and software engineer.
+
+Build a complete, production-ready, modern, mobile-responsive web application for **Syangbo Suppliers, Phidim, Nepal**.
+
+The business specializes in supplying computer and electronic products and providing technical, mechanical, installation, maintenance, and repair services to private organizations, government offices, schools, colleges, businesses, and individual customers.
+
+The application must support both **online product purchasing and online service booking/request management**.
+
+Do not build just a UI prototype. Develop a fully functional application with frontend, backend, database integration, authentication, image upload, notifications, and admin management.
+
+---
+
+# 1. TECHNOLOGY STACK
+
+Use the following technologies strictly:
+
+### Frontend
+- React.js
+- JavaScript (.js and .jsx)
+- Vite
+- React Router DOM
+- Tailwind CSS
+- Material UI or Lucide React icons
+- Axios
+- Context API or Redux Toolkit for state management
+- Socket.IO Client for real-time notifications
+
+### Backend
+- Node.js
+- Express.js
+- JavaScript (.js)
+- REST API architecture
+- Socket.IO for real-time communication
+- JWT verification where appropriate
+
+### Database
+- MongoDB
+- Mongoose ODM
+
+### Authentication
+- Firebase Authentication
+- Email and password login
+- Google login (optional)
+- Admin and customer role management
+- Secure Firebase token verification on backend
+
+### Image and File Storage
+- Cloudinary
+- Multer for handling multipart file uploads
+- Cloudinary image upload and deletion
+- Image optimization and automatic resizing
+
+### Other Requirements
+- Environment variables using dotenv
+- bcryptjs where locally managed passwords are required
+- Helmet
+- CORS
+- Express rate limiting
+- Input validation
+- Error handling middleware
+
+Use JavaScript only. Do not use TypeScript.
+
+---
+
+# 2. WEBSITE DESIGN AND BRANDING
+
+Create a beautiful, premium, professional technology-business website.
+
+Business name: SYANGBO SUPPLIERS
+
+Location: Phidim, Panchthar, Koshi Province, Nepal.
+
+Business category: Computer, IT Equipment, Electronic Products, Technical Services and Maintenance.
+
+### Design Requirements
+- Modern technology-inspired design.
+- Professional color combination: Dark navy blue, white, and vibrant blue.
+- Clean typography.
+- Beautiful product cards.
+- Modern buttons and icons.
+- Smooth hover effects and animations.
+- Attractive homepage banners.
+- Professional navigation menu.
+- Beautiful footer.
+- Consistent spacing and responsive layouts.
+- Loading skeletons and attractive empty states.
+- Confirmation dialogs for important actions.
+- Toast notifications for success and error messages.
+
+The website must look professional on:
+- Desktop computers
+- Laptops
+- Tablets
+- Android smartphones
+- iPhones
+- Small-screen devices
+
+Use a mobile-first responsive design.
+
+---
+
+# 3. CUSTOMER-FACING WEBSITE
+
+Create the following public pages.
+
+### A. Homepage
+
+Design a professional homepage containing:
+
+1. Header with company logo and business name.
+2. Navigation menu:
+   - Home
+   - Products
+   - Services
+   - About Us
+   - Our Clients
+   - Contact Us
+3. Login and Register buttons.
+4. Attractive hero banner with call-to-action buttons:
+   - Explore Products
+   - Book a Service
+5. Featured product categories.
+6. Featured products.
+7. Our Services section.
+8. Why Choose Syangbo Suppliers section.
+9. Our Client Organizations carousel.
+10. Customer Reviews carousel.
+11. Business statistics section.
+12. Contact information.
+13. Google Maps location section.
+14. Footer with useful links and social media links.
+
+All homepage sections must be manageable from the admin dashboard.
+
+### B. Product Categories
+
+Create dynamic product categories and subcategories.
+
+Example categories:
+
+- Laptop
+- Desktop Computer
+- All-in-One Computer
+- Computer Accessories
+- Printers
+- CCTV Cameras
+- Networking Equipment
+- Routers and Switches
+- Biometric Devices
+- E-Attendance Devices
+- Smart Boards
+- Projectors
+- UPS and Power Backup
+- Storage Devices
+- Computer Components
+- Other Electronic Accessories
+
+Admin must be able to add new categories and subcategories at any time.
+
+### C. Product Listing Page
+
+Display products with:
+
+- Product image
+- Product name
+- Category
+- Brand
+- Model
+- Short description
+- Price in NPR
+- Discount price (if available)
+- Stock availability
+- Product condition
+- View Details button
+- Add to Cart button
+- Buy Now button
+
+Include:
+- Search products
+- Category filtering
+- Subcategory filtering
+- Brand filtering
+- Price range filtering
+- Sorting by price and newest products
+- Pagination
+
+### D. Product Details Page
+
+Display:
+
+- Multiple product images.
+- Product name.
+- Brand and model.
+- Product description.
+- Technical specifications.
+- Price in NPR.
+- Discount price.
+- Stock availability.
+- Warranty information.
+- Delivery information.
+- Quantity selector.
+- Add to Cart.
+- Buy Now.
+- Related products.
+
+### E. Shopping Cart
+
+Customers should be able to:
+
+- Add products.
+- Increase or decrease quantity.
+- Remove products.
+- View subtotal.
+- View discounts.
+- View delivery charges.
+- View total amount.
+- Proceed to checkout.
+
+Cart data should remain available after customers log in again.
+
+### F. Checkout and Online Orders
+
+Create a complete checkout system.
+
+Collect:
+
+- Customer name.
+- Phone number.
+- Email address.
+- Delivery address.
+- Municipality.
+- District.
+- Province.
+- Additional instructions.
+
+Payment methods:
+
+- Cash on Delivery (COD).
+- Bank transfer (optional, configurable).
+- eSewa integration can be added as a future module.
+
+Generate a unique order number for every order.
+
+After placing an order:
+- Save the order in MongoDB.
+- Show order confirmation.
+- Notify the admin instantly.
+- Notify the customer.
+- Display order status in the customer dashboard.
+
+Order statuses:
+
+- Pending
+- Confirmed
+- Processing
+- Ready for Delivery
+- Shipped
+- Delivered
+- Cancelled
+
+---
+
+# 4. ONLINE MECHANICAL SERVICE REQUEST SYSTEM
+
+Create a dedicated Mechanical Services page.
+
+Customers can request mechanical and technical services online.
+
+Example services:
+
+- Computer hardware repair
+- Desktop computer repair
+- Laptop repair
+- Printer repair
+- CCTV installation and repair
+- Networking installation
+- LAN setup
+- Router configuration
+- Server installation and maintenance
+- Biometric attendance device installation
+- Smart board installation
+- Projector installation
+- UPS maintenance
+- Office IT infrastructure setup
+- Other technical and mechanical services
+
+### Service Request Form
+
+Customers must provide:
+
+- Customer name
+- Phone number
+- Email
+- Organization name (optional)
+- Service category
+- Service description
+- Location
+- Preferred date
+- Preferred time
+- Service type:
+  - On-site service
+  - Workshop service
+- Upload supporting images (optional)
+- Additional notes
+
+After submission:
+
+1. Save the request in MongoDB.
+2. Generate a unique service request number.
+3. Notify admin instantly.
+4. Display the request in the admin dashboard.
+5. Allow admin to review the request.
+6. Allow admin to approve or reject it.
+7. Allow admin to assign a technician.
+8. Allow admin to set service date and time.
+9. Notify the customer about the response.
+10. Allow customers to track their service request.
+
+Service request statuses:
+
+- Submitted
+- Under Review
+- Approved
+- Technician Assigned
+- Scheduled
+- In Progress
+- Completed
+- Rejected
+- Cancelled
+
+---
+
+# 5. ELECTRONIC PRODUCT MAINTENANCE AND APPOINTMENT SYSTEM
+
+This is one of the most important features.
+
+Create a complete online maintenance booking system.
+
+Customers who have electronic or computer-related products requiring maintenance should be able to submit maintenance requests online.
+
+### Customer Workflow
+
+1. Customer visits the website.
+2. Opens the Maintenance Request page.
+3. Selects the product category.
+4. Enters product information.
+5. Uploads product images.
+6. Explains the problem.
+7. Submits the maintenance request.
+8. Receives a unique maintenance request ID.
+9. Admin receives an instant notification.
+10. Admin checks the submitted product information.
+11. Admin responds to the customer.
+12. Admin sets the date and time for bringing the product to the shop.
+13. Customer receives the appointment notification.
+14. Customer visits Syangbo Suppliers with the product at the scheduled time.
+
+### Maintenance Request Form
+
+Include:
+
+- Customer name
+- Contact number
+- Email
+- Organization name (optional)
+- Product category
+- Product name
+- Brand
+- Model number
+- Serial number (optional)
+- Product warranty status
+- Problem description
+- Upload product images
+- Upload video (optional, if supported)
+- Preferred appointment date
+- Preferred appointment time
+- Additional remarks
+
+### Admin Response Features
+
+Admin should be able to:
+
+- View all maintenance requests.
+- View customer details.
+- View uploaded product images.
+- Download or view uploaded attachments.
+- Accept or reject requests.
+- Ask customers for additional information.
+- Set appointment date.
+- Set appointment time.
+- Reschedule appointments.
+- Add internal remarks.
+- Add instructions for customers.
+- Update maintenance status.
+
+Customer should receive notifications whenever the admin updates the request.
+
+### Maintenance Status
+
+- New Request
+- Under Review
+- Additional Information Required
+- Accepted
+- Appointment Scheduled
+- Customer Visited
+- Maintenance in Progress
+- Waiting for Parts
+- Ready for Collection
+- Completed
+- Rejected
+- Cancelled
+
+Display the complete maintenance history in the customer's dashboard.
+
+---
+
+# 6. CUSTOMER DASHBOARD
+
+Create a professional customer dashboard.
+
+Dashboard features:
+
+### Overview
+- Total Orders
+- Pending Orders
+- Completed Orders
+- Total Service Requests
+- Pending Maintenance Requests
+- Upcoming Appointments
+
+### My Orders
+- View orders.
+- View order details.
+- Track order status.
+- View order history.
+- Cancel eligible orders.
+
+### My Service Requests
+- Submit new service requests.
+- View submitted requests.
+- View admin responses.
+- Track service status.
+- View assigned appointment dates.
+
+### My Maintenance Requests
+- Submit maintenance requests.
+- View uploaded product images.
+- View admin responses.
+- View appointment dates and times.
+- Request rescheduling.
+- Track maintenance status.
+
+### My Profile
+- Edit personal information.
+- Update phone number.
+- Manage addresses.
+- Change profile image.
+- Manage account settings.
+
+### Notifications
+- Receive order notifications.
+- Receive service request updates.
+- Receive maintenance appointment notifications.
+- Receive appointment reminders.
+- Mark notifications as read.
+
+---
+
+# 7. ADMIN AUTHENTICATION AND ROLE MANAGEMENT
+
+Create a secure admin login system.
+
+Roles:
+
+1. Super Admin
+2. Admin
+3. Staff (optional)
+4. Customer
+
+Admin access must be protected on both frontend and backend.
+
+Never rely only on hiding admin routes in React.
+
+Verify Firebase authentication tokens and user roles on the backend.
+
+Implement role-based permissions.
+
+Super Admin can manage all administrators, users, products, services, content, and settings.
+
+---
+
+# 8. ADMIN DASHBOARD
+
+Create a clean, modern, beautiful and professional admin dashboard.
+
+### Dashboard Layout
+
+Left sidebar navigation:
+
+- Dashboard
+- Orders
+- Service Requests
+- Maintenance Requests
+- Appointments
+- Products
+- Categories
+- Subcategories
+- Customers
+- Technicians
+- Client Organizations
+- Customer Reviews
+- Homepage Management
+- About Us Management
+- Services Page Management
+- Contact Page Management
+- Notifications
+- Reports and Analytics
+- Website Settings
+- Admin Users
+- Logout
+
+### Dashboard Overview
+
+Display beautiful statistic cards:
+
+- Total Revenue
+- Total Orders
+- Pending Orders
+- Completed Orders
+- Total Products
+- Total Customers
+- Pending Service Requests
+- Pending Maintenance Requests
+- Upcoming Appointments
+
+Add charts:
+
+- Daily Sales
+- Weekly Sales
+- Monthly Sales
+- Annual Sales
+- Order Statistics
+- Product Performance
+- Service Request Statistics
+
+Include:
+- Recent orders table.
+- Recent maintenance requests.
+- Recent service requests.
+- Upcoming appointments.
+- Recent customer registrations.
+
+Use clean charts and attractive data visualization.
+
+---
+
+# 9. PRODUCT MANAGEMENT
+
+Admin must have complete CRUD functionality.
+
+Admin can:
+
+- Create products.
+- Edit products.
+- Delete products.
+- View products.
+- Search products.
+- Filter products.
+- Manage product stock.
+- Manage product prices.
+- Manage discounts.
+- Manage product specifications.
+- Manage warranty details.
+- Mark products as featured.
+- Enable or disable products.
+
+### Product Creation Form
+
+Fields:
+
+- Product name
+- Category
+- Subcategory
+- Brand
+- Model
+- SKU
+- Description
+- Technical specifications
+- Regular price
+- Discount price
+- Stock quantity
+- Warranty
+- Product condition
+- Featured product toggle
+- Product status
+
+### Product Image Upload
+
+Allow administrators to upload product images directly from their computer.
+
+Requirements:
+
+- Use Cloudinary for storage.
+- Support JPG, JPEG, PNG and WEBP.
+- Validate file type.
+- Validate file size.
+- Show image preview immediately before uploading.
+- Show upload progress.
+- Allow image removal.
+- Allow multiple images.
+- Allow selecting a primary image.
+- Allow changing image order.
+- Show uploaded image previews in edit forms.
+- Allow deleting old images from Cloudinary when replacing or deleting products.
+
+Use a clear image-upload interface with drag-and-drop support.
+
+IMPORTANT: Validate all uploads on the backend. Never trust file extensions alone. Restrict upload size and verify actual image MIME types. Use secure Cloudinary credentials through environment variables.
+
+---
+
+# 10. CATEGORY AND SUBCATEGORY MANAGEMENT
+
+Admin can:
+
+- Create categories.
+- Edit categories.
+- Delete categories.
+- Create subcategories.
+- Edit subcategories.
+- Delete subcategories.
+- Upload category images.
+- Upload subcategory images.
+- Preview images before saving.
+- Change category order.
+- Enable or disable categories.
+
+Categories should dynamically appear on the public website.
+
+Prevent deleting categories that contain products unless those products are reassigned or the admin explicitly handles them.
+
+---
+
+# 11. ORDER MANAGEMENT
+
+Admin must have complete control over customer orders.
+
+Features:
+
+- View all orders.
+- Search by order ID.
+- Search by customer name.
+- Search by phone number.
+- Filter by order status.
+- Filter by date.
+- View order details.
+- Edit order information.
+- Edit order items and quantities.
+- Update order status.
+- Update payment status.
+- Add internal notes.
+- Delete orders with confirmation.
+- Print invoices.
+- Download invoices as PDF.
+- Contact customers.
+
+Whenever an order status changes, notify the customer.
+
+Maintain an order activity log for important changes.
+
+For financial reporting, retain an appropriate audit history of deleted or modified orders.
+
+---
+
+# 12. SERVICE AND MAINTENANCE MANAGEMENT
+
+Create separate admin modules for:
+
+A. Mechanical and Technical Service Requests
+
+B. Electronic Product Maintenance Requests
+
+C. Appointment Management
+
+Admin must be able to:
+
+- View all requests.
+- Search and filter requests.
+- View uploaded images.
+- Respond to customers.
+- Approve or reject requests.
+- Assign technicians.
+- Schedule appointments.
+- Reschedule appointments.
+- Change request statuses.
+- Add private internal remarks.
+- Add customer-visible remarks.
+- Delete requests with confirmation.
+- View request history.
+
+Create an appointment calendar with:
+
+- Daily view.
+- Weekly view.
+- Monthly view.
+
+Prevent accidental appointment conflicts where possible.
+
+---
+
+# 13. CLIENT ORGANIZATION MANAGEMENT
+
+Create a dedicated admin module for managing client organizations.
+
+The homepage should display client organizations in a beautiful responsive carousel.
+
+Admin can:
+
+- Add organization.
+- Edit organization.
+- Delete organization.
+- Upload organization logo.
+- Preview logo.
+- Enter organization name.
+- Enter organization description.
+- Add website URL.
+- Set display order.
+- Activate or deactivate organization.
+
+Display logos in an attractive carousel on the homepage.
+
+Example client types:
+- Government offices
+- Schools
+- Colleges
+- Private companies
+- Financial institutions
+- Other organizations
+
+Do not create fake client names. Use sample placeholder data only until real clients are added.
+
+---
+
+# 14. CUSTOMER REVIEWS MANAGEMENT
+
+Create a customer review management system.
+
+Admin can:
+
+- Create reviews.
+- Edit reviews.
+- Delete reviews.
+- Approve or reject reviews.
+- Upload customer photos (optional).
+- Enter customer name.
+- Enter organization name.
+- Enter review text.
+- Select star rating.
+- Set display order.
+
+Display approved customer reviews in a beautiful responsive homepage carousel.
+
+Customers may submit reviews through the website, but reviews must be approved by admin before appearing publicly.
+
+---
+
+# 15. WEBSITE CONTENT MANAGEMENT SYSTEM (CMS)
+
+Admin must be able to manage all website content without modifying code.
+
+Create editable CMS modules for:
+
+### Homepage
+- Hero title.
+- Hero subtitle.
+- Hero images.
+- Banner content.
+- Call-to-action buttons.
+- Featured sections.
+- Homepage section visibility.
+- Why Choose Us content.
+
+### About Us
+- Company introduction.
+- Company history.
+- Mission.
+- Vision.
+- Core values.
+- Company images.
+
+### Our Services
+- Service title.
+- Service descriptions.
+- Service images.
+- Service categories.
+- Service ordering.
+
+### Contact Us
+- Business address.
+- Phone numbers.
+- Email addresses.
+- Google Maps location.
+- Office hours.
+- Social media links.
+- Contact form settings.
+
+All content must be dynamically loaded from MongoDB.
+
+Create an attractive admin editor with image previews.
+
+---
+
+# 16. REAL-TIME NOTIFICATION SYSTEM WITH SOUND
+
+This is a critical requirement.
+
+Use Socket.IO to implement real-time notifications.
+
+### Admin Notifications
+
+Notify admin immediately when:
+
+- A new product order is placed.
+- A customer submits a mechanical service request.
+- A customer submits a maintenance request.
+- A customer requests an appointment.
+- A customer sends additional information.
+- A customer submits a review.
+
+### Customer Notifications
+
+Notify customers immediately when:
+
+- An order is confirmed.
+- An order is processed.
+- An order is shipped.
+- An order is delivered.
+- A service request is approved or rejected.
+- A technician is assigned.
+- A service appointment is scheduled.
+- A maintenance request is accepted.
+- An appointment date or time is changed.
+- A maintenance product is ready for collection.
+
+### Sound Notification
+
+Implement notification sound functionality.
+
+Requirements:
+
+- Play a short notification sound when a new order or service request arrives.
+- Display a notification badge with unread count.
+- Show real-time notification dropdown.
+- Allow marking notifications as read.
+- Allow viewing notification history.
+- Allow enabling or disabling notification sounds.
+- Allow different notification sounds for orders and service requests if practical.
+
+IMPORTANT:
+- Modern browsers may block autoplay audio.
+- Enable sound after the user interacts with the website.
+- Provide a sound test button in notification settings.
+- Do not repeatedly play sounds for the same notification.
+- Persist notifications in MongoDB.
+- Use Socket.IO for real-time delivery.
+- Add browser notifications where permission is granted.
+
+---
+
+# 17. REPORTS AND ANALYTICS
+
+Admin should be able to generate reports.
+
+### Sales Reports
+- Daily sales.
+- Weekly sales.
+- Monthly sales.
+- Annual sales.
+- Custom date range.
+
+### Product Reports
+- Best-selling products.
+- Low-stock products.
+- Out-of-stock products.
+- Product sales performance.
+
+### Order Reports
+- Total orders.
+- Pending orders.
+- Completed orders.
+- Cancelled orders.
+- Payment statistics.
+
+### Service Reports
+- Total service requests.
+- Completed service requests.
+- Pending service requests.
+- Technician performance.
+
+### Maintenance Reports
+- Total maintenance requests.
+- Completed maintenance.
+- Pending maintenance.
+- Upcoming appointments.
+
+Allow exporting reports to PDF and Excel.
+
+Use Nepalese Rupees (NPR) for financial values.
+
+---
+
+# 18. CONTACT AND CUSTOMER COMMUNICATION
+
+Create a contact form.
+
+Customers can submit:
+
+- Name.
+- Email.
+- Phone.
+- Subject.
+- Message.
+
+Admin can view, manage, and respond to inquiries.
+
+Provide click-to-call phone links and WhatsApp contact links where configured.
+
+---
+
+# 19. DATABASE DESIGN
+
+Create properly structured MongoDB/Mongoose models.
+
+Suggested models:
+
+1. User
+2. Product
+3. Category
+4. Subcategory
+5. Cart
+6. Order
+7. OrderItem
+8. ServiceCategory
+9. ServiceRequest
+10. MaintenanceRequest
+11. Appointment
+12. Technician
+13. Notification
+14. ClientOrganization
+15. Review
+16. WebsiteContent
+17. ContactMessage
+18. AdminActivityLog
+19. WebsiteSettings
+
+Use appropriate references, indexes, timestamps, validation, and relationships.
+
+Generate unique order numbers, service request numbers, and maintenance request numbers.
+
+Use transactions where necessary for critical order and inventory operations.
+
+---
+
+# 20. SECURITY AND VALIDATION
+
+Implement:
+
+- Firebase token verification.
+- Backend role-based authorization.
+- Protected admin APIs.
+- Secure file uploads.
+- Input validation.
+- XSS protection.
+- MongoDB query sanitization.
+- Rate limiting.
+- CORS restrictions.
+- Helmet security headers.
+- Secure error handling.
+- Environment-based secrets.
+- Audit logs for important admin operations.
+
+Never expose Firebase service account credentials or Cloudinary API secrets in frontend code.
+
+---
+
+# 21. PROJECT FOLDER STRUCTURE
+
+Create a clean and maintainable folder structure.
+
+syangbo-suppliers/
+│
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── assets/
+│       ├── components/
+│       ├── layouts/
+│       ├── pages/
+│       │   ├── public/
+│       │   ├── customer/
+│       │   └── admin/
+│       ├── context/
+│       ├── hooks/
+│       ├── services/
+│       ├── firebase/
+│       ├── routes/
+│       ├── utils/
+│       ├── App.jsx
+│       └── main.jsx
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── sockets/
+│   ├── utils/
+│   ├── uploads/
+│   └── server.js
+│
+├── .gitignore
+└── README.md
+
+Use separate frontend and backend package.json files.
+
+---
+
+# 22. ENVIRONMENT VARIABLES
+
+Create example .env.example files.
+
+Frontend:
+
+VITE_API_URL=
+VITE_FIREBASE_API_KEY=
+VITE_FIREBASE_AUTH_DOMAIN=
+VITE_FIREBASE_PROJECT_ID=
+VITE_FIREBASE_STORAGE_BUCKET=
+VITE_FIREBASE_MESSAGING_SENDER_ID=
+VITE_FIREBASE_APP_ID=
+
+Backend:
+
+PORT=5000
+MONGODB_URI=
+FIREBASE_PROJECT_ID=
+FIREBASE_CLIENT_EMAIL=
+FIREBASE_PRIVATE_KEY=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+CLIENT_URL=
+NODE_ENV=development
+
+Never commit actual credentials.
+
+I will provide the Firebase project credentials and Cloudinary credentials later. Build the integration structure now with clear instructions for configuring them.
+
+---
+
+# 23. DEVELOPMENT AND RUNNING COMMANDS
+
+The application must run locally.
+
+Frontend:
+npm install
+npm run dev
+
+Backend:
+npm install
+nodemon start server.js
+
+Configure the backend package.json scripts appropriately so the above backend command works.
+
+Also provide:
+- Production build command.
+- Production server command.
+- Database setup instructions.
+- Firebase configuration instructions.
+- Cloudinary configuration instructions.
+
+---
+
+# 24. IMPORTANT DEVELOPMENT INSTRUCTIONS
+
+Follow these instructions carefully:
+
+1. Build a fully functional application, not a static design.
+2. Implement real MongoDB CRUD operations.
+3. Connect every form to backend APIs.
+4. Ensure all buttons perform their intended functions.
+5. Use reusable React components.
+6. Implement proper frontend and backend validation.
+7. Use loading indicators during API requests.
+8. Show meaningful success and error messages.
+9. Implement pagination for large datasets.
+10. Make all pages fully responsive.
+11. Use Cloudinary for all product, category, and content image uploads.
+12. Show image previews before saving.
+13. Implement real-time Socket.IO notifications.
+14. Implement notification sound functionality.
+15. Protect admin routes and APIs.
+16. Ensure customers can track orders and service requests.
+17. Use NPR as the default currency.
+18. Use Asia/Kathmandu as the default application timezone.
+19. Use proper date formatting.
+20. Ensure appointment dates cannot accidentally be booked in the past.
+21. Do not hardcode products, orders, customer records, or dashboard statistics.
+22. Provide realistic seed data only where needed for development.
+23. Add proper empty states when no data exists.
+24. Make the application easy to maintain and extend.
+
+---
+
+# 25. FINAL DELIVERABLES
+
+Deliver the complete working source code for both frontend and backend.
+
+Also provide:
+
+- MongoDB database models.
+- All REST API routes.
+- Controllers and middleware.
+- Firebase authentication integration.
+- Cloudinary upload integration.
+- Socket.IO notification integration.
+- Responsive customer website.
+- Complete customer dashboard.
+- Complete admin dashboard.
+- Product and category management.
+- Order management.
+- Mechanical service request management.
+- Electronic maintenance booking.
+- Appointment scheduling.
+- Homepage CMS.
+- Client organizations carousel.
+- Customer reviews carousel.
+- Reports and analytics.
+- README installation guide.
+- .env.example files.
+- Development and production run commands.
+
+# FINAL QUALITY REQUIREMENT
+
+The final application should look and function like a professional commercial e-commerce and IT service management platform.
+
+The public website must build customer trust and make purchasing products or requesting technical services easy.
+
+The admin dashboard must make it easy for Syangbo Suppliers staff to manage products, sales, orders, services, maintenance requests, appointments, customers, and website content from one centralized system.
+
+Develop the project module by module, test every API, connect the frontend and backend properly, and ensure there are no broken routes, placeholder buttons, or non-functional forms.
+
+Do not stop after generating the homepage. Complete the entire application.

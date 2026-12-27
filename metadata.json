@@ -1,0 +1,6 @@
+{
+  "name": "Syangbo Suppliers",
+  "description": "Computer, IT Equipment, Electronic Products & Technical Services Management Platform for Syangbo Suppliers, Phidim, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
